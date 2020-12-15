@@ -55,6 +55,18 @@ http://ds.iris.edu/message-center/admin_moderate/ : Full moderation of everythin
   - ex: "Hi Tim, this sounds great!"
   - Replies go to the sender anyway, so these should be deleted
 
+### Job Postings
+
+Job postings have some particular requirements:
+
+- The message should be plain text, and contain at least the basic facts of the job
+  - Links to more details are fine, but that shouldn't be the only content 
+- It should be a *paying* job (not for internships!)
+- It should be addressed to the list (no preamble, ie. "Can you post this on your site?")
+
+
+## Examples
+
 Typical view of the admin queue:  
 ![](ModerationQueue.png)
 
@@ -63,3 +75,4 @@ This job has an attached PDF, we need text:
 
 The "other" lists are the hardest because it's a process of elimination, I approved this one:
 ![](Hmm.png)
+
