@@ -2,6 +2,7 @@
 - [Moderation Actions](#moderation-actions)
 - [Moderation Pages](#moderation-pages)
 - [Common cases](#common-cases)
+  - [Job Postings](#job-postings)
 
 ## Notifications
 
